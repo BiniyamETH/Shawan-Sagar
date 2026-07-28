@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shawan Sagar — Real Estate Sales Representative | HomeLife Today Realty</title>
+<meta name="description" content="Shawan Sagar, Sales Representative at HomeLife Today Realty Ltd. Brokerage, Toronto. Expert help for home buyers and sellers. Call 416.876.0773.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0C1622;          /* deep night navy (billboard background) */
+    --ink-2:#122033;        /* raised navy panel */
+    --gold:#E3BE5A;         /* billboard phone-number gold */
+    --gold-deep:#C9A33B;
+    --paper:#F6F2E8;        /* warm paper for light sections */
+    --white:#FFFFFF;
+    --muted:#98A6B8;        /* muted slate on dark */
+    --line:rgba(227,190,90,.25);
+    --maxw:1080px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+  body{
+    font-family:'Public Sans',system-ui,sans-serif;
+    background:var(--ink);
+    color:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* ---------- header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(12,22,34,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.15rem;letter-spacing:.01em;text-decoration:none}
+  .brand em{font-style:normal;color:var(--gold)}
+  .nav-links{display:flex;gap:26px;align-items:center;list-style:none}
+  .nav-links a{text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted);transition:color .15s}
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--gold)}
+  .nav-call{
+    text-decoration:none;background:var(--gold);color:var(--ink);
+    font-weight:700;font-size:.9rem;padding:9px 18px;border-radius:4px;
+    transition:background .15s;
+  }
+  .nav-call:hover,.nav-call:focus-visible{background:var(--gold-deep)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  @media(max-width:760px){.nav-links li:not(:last-child){display:none}}
+
+  /* ---------- hero ---------- */
+  .hero{padding:84px 0 72px;position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(700px 340px at 85% 0%, rgba(227,190,90,.10), transparent 65%),
+      radial-gradient(500px 300px at 0% 100%, rgba(227,190,90,.05), transparent 60%);
+    pointer-events:none;
+  }
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--gold);margin-bottom:18px;
+  }
+  .hero h1{
+    font-family:'Fraunces',serif;font-weight:600;
+    font-size:clamp(2.6rem,6vw,4.3rem);
+    line-height:1.05;letter-spacing:-.01em;max-width:14ch;
+  }
+  .hero .role{margin-top:14px;color:var(--muted);font-size:1.05rem}
+  .hero .role strong{color:var(--white);font-weight:600}
+
+  /* signature: the billboard phone number, huge and tappable */
+  .bigphone{
+    display:inline-block;margin-top:38px;text-decoration:none;
+    font-family:'Fraunces',serif;font-weight:700;color:var(--gold);
+    font-size:clamp(2.2rem,7.5vw,4.6rem);letter-spacing:.01em;line-height:1;
+    border-bottom:3px solid transparent;transition:border-color .15s;
+  }
+  .bigphone:hover,.bigphone:focus-visible{border-color:var(--gold)}
+  .bigphone .dot{color:rgba(227,190,90,.45)}
+  .hero .tap{margin-top:10px;font-size:.85rem;color:var(--muted)}
+  .hero-cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{
+    display:inline-block;text-decoration:none;font-weight:700;font-size:.95rem;
+    padding:13px 26px;border-radius:4px;transition:.15s;
+  }
+  .btn-gold{background:var(--gold);color:var(--ink)}
+  .btn-gold:hover{background:var(--gold-deep)}
+  .btn-ghost{border:1px solid var(--line);color:var(--white)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+  /* ---------- buyers / sellers ---------- */
+  .split{padding:78px 0;border-top:1px solid var(--line)}
+  .split-head{margin-bottom:44px;max-width:56ch}
+  h2{font-family:'Fraunces',serif;font-weight:600;font-size:clamp(1.7rem,3.4vw,2.4rem);line-height:1.15}
+  .split-head p{margin-top:12px;color:var(--muted)}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media(max-width:760px){.cols{grid-template-columns:1fr}}
+  .panel{
+    background:var(--ink-2);border:1px solid var(--line);border-radius:8px;
+    padding:34px 30px;
+  }
+  .panel h3{
+    font-family:'Fraunces',serif;font-weight:600;font-size:1.35rem;
+    color:var(--gold);margin-bottom:20px;
+  }
+  .panel ul{list-style:none}
+  .panel li{
+    padding:11px 0 11px 26px;position:relative;
+    border-bottom:1px solid rgba(255,255,255,.06);font-size:.97rem;
+  }
+  .panel li:last-child{border-bottom:none}
+  .panel li::before{content:"—";position:absolute;left:0;color:var(--gold)}
+  .panel .fine{margin-top:16px;font-size:.8rem;color:var(--muted)}
+
+  /* ---------- about (light section) ---------- */
+  .about{background:var(--paper);color:var(--ink);padding:80px 0}
+  .about .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  @media(max-width:820px){.about .grid{grid-template-columns:1fr;gap:32px}}
+  .about h2{color:var(--ink)}
+  .about p{margin-top:16px;color:#3A4656;max-width:58ch}
+  .about .quote{
+    font-family:'Fraunces',serif;font-weight:600;font-size:1.5rem;line-height:1.35;
+    border-left:3px solid var(--gold-deep);padding-left:22px;color:var(--ink);
+  }
+  .about .quote small{
+    display:block;margin-top:14px;font-family:'Public Sans',sans-serif;
+    font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6B7686;
+  }
+  .stats{margin-top:30px;display:flex;gap:40px;flex-wrap:wrap}
+  .stat b{font-family:'Fraunces',serif;font-size:1.6rem;font-weight:700;color:var(--ink)}
+  .stat span{display:block;font-size:.82rem;color:#6B7686;margin-top:2px}
+
+  /* ---------- process ---------- */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.steps{grid-template-columns:1fr}}
+  .step{border-top:2px solid var(--line);padding-top:20px}
+  .step .num{
+    font-family:'Fraunces',serif;font-size:2.2rem;font-weight:700;
+    color:var(--gold);line-height:1;display:block;margin-bottom:10px;
+  }
+  .step h4{font-size:1.02rem;font-weight:700;margin-bottom:8px}
+  .step p{font-size:.92rem;color:var(--muted)}
+
+  /* ---------- band ---------- */
+  .band{
+    background:var(--gold);color:var(--ink);padding:46px 0;
+  }
+  .band .wrap{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
+  .band h3{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem);font-weight:600;line-height:1.2;max-width:22ch}
+  .band p{font-size:.95rem;margin-top:8px;color:#3A3524;max-width:44ch}
+  .band a{
+    background:var(--ink);color:var(--gold);text-decoration:none;font-weight:700;
+    padding:15px 30px;border-radius:4px;white-space:nowrap;transition:opacity .15s;
+  }
+  .band a:hover{opacity:.88}
+
+  /* ---------- areas ---------- */
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+  .chip{
+    border:1px solid var(--line);border-radius:999px;padding:8px 18px;
+    font-size:.9rem;color:var(--white);background:var(--ink-2);
+  }
+
+  /* ---------- faq ---------- */
+  .faq-list{border-top:1px solid var(--line)}
+  .faq-list details{border-bottom:1px solid var(--line);padding:20px 0}
+  .faq-list summary{
+    cursor:pointer;list-style:none;font-weight:600;font-size:1.05rem;
+    display:flex;justify-content:space-between;gap:18px;align-items:center;
+  }
+  .faq-list summary::-webkit-details-marker{display:none}
+  .faq-list summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1;flex-shrink:0}
+  .faq-list details[open] summary::after{content:"\2013"}
+  .faq-list p{margin-top:14px;color:var(--muted);max-width:70ch}
+
+  /* ---------- contact ---------- */
+  .contact{padding:80px 0}
+  .contact .card{
+    background:var(--ink-2);border:1px solid var(--line);border-radius:8px;
+    padding:44px 38px;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;
+  }
+  @media(max-width:760px){.contact .card{grid-template-columns:1fr;padding:34px 26px}}
+  .contact h2 em{font-style:normal;color:var(--gold)}
+  .contact p{margin-top:12px;color:var(--muted);max-width:44ch}
+  .details{list-style:none;font-size:.97rem}
+  .details li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .details li:last-child{border-bottom:none}
+  .details .k{min-width:74px;color:var(--muted);font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding-top:2px}
+  .details a{color:var(--gold);text-decoration:none}
+  .details a:hover{text-decoration:underline}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--muted);font-size:.85rem}
+  footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer b{color:var(--white)}
+
+  /* mobile sticky call bar */
+  .callbar{display:none}
+  @media(max-width:640px){
+    .callbar{
+      display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;
+      background:var(--gold);color:var(--ink);text-decoration:none;
+      justify-content:center;align-items:center;gap:8px;
+      font-weight:700;padding:15px;font-size:1rem;
+    }
+  }
+
+  /* reveal on scroll — only ever hidden when JS is confirmed running (html.js) */
+  .js .rev{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+  .js .rev.in{opacity:1;transform:none}
+  /* hero content is never JS-gated: the phone number must paint immediately */
+  .js .hero .rev{opacity:1;transform:none}
+  @media (prefers-reduced-motion: reduce){
+    .js .rev{opacity:1;transform:none}
+  }
+</style>
+<script>
+  /* Adds html.js so the CSS above can hide reveal targets. If this never runs
+     (JS blocked/disabled), nothing is hidden and the page renders in full. */
+  document.documentElement.className += ' js';
+</script>
+<noscript><style>.rev{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Shawan <em>Sagar</em></a>
+    <ul class="nav-links">
+      <li><a href="#buyers-sellers">Buyers &amp; Sellers</a></li>
+      <li><a href="#process">How It Works</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a class="nav-call" href="tel:+14168760773">Call 416.876.0773</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow rev">HomeLife Today Realty Ltd., Brokerage · Toronto</span>
+      <h1 class="rev">An expert, efficient &amp; experienced realtor.</h1>
+      <p class="role rev"><strong>Shawan Sagar</strong> — Real Estate Sales Representative</p>
+      <a class="bigphone rev" href="tel:+14168760773" aria-label="Call Shawan Sagar at 416 876 0773">416<span class="dot">.</span>876<span class="dot">.</span>0773</a>
+      <p class="tap rev">Tap to call — free, confidential consultation</p>
+      <div class="hero-cta rev">
+        <a class="btn btn-gold" href="mailto:shawanibs@gmail.com">Email Shawan</a>
+        <a class="btn btn-ghost" href="#buyers-sellers">What I do for you</a>
+    </div>
+        </div>
+</section>
+
+  <section class="split" id="buyers-sellers">
+    <div class="wrap">
+      <div class="split-head rev">
+        <h2>Whether you're buying or selling, you get a full plan.</h2>
+        <p>Every client gets a clear strategy from day one — not just a listing or a lockbox.</p>
+      </div>
+      <div class="cols">
+        <div class="panel rev">
+          <h3>For Buyers</h3>
+          <ul>
+            <li>Ideal prices through adept negotiation</li>
+            <li>Unrivaled mortgage rates through trusted lenders</li>
+            <li>Confidential consultation &amp; market evaluation</li>
+          </ul>
+        </div>
+        <div class="panel rev">
+          <h3>For Sellers</h3>
+          <ul>
+            <li>Multiple open houses</li>
+            <li>Flyers, feature sheets &amp; property websites</li>
+            <li>Community newspapers</li>
+            <li>Social media ads</li>
+            <li>Best marketing &amp; top negotiating for expected prices</li>
+          </ul>
+          <p class="fine">*Staging available (conditions apply)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" id="process">
+    <div class="wrap">
+      <div class="split-head rev">
+        <h2>How it works</h2>
+        <p>Four straightforward steps, whether you're listing your home or looking for your next one.</p>
+      </div>
+      <div class="steps">
+        <div class="step rev">
+          <span class="num">01</span>
+          <h4>Free consultation</h4>
+          <p>A confidential conversation about your goals, your timeline, and your budget — no obligation, no pressure.</p>
+        </div>
+        <div class="step rev">
+          <span class="num">02</span>
+          <h4>Market evaluation</h4>
+          <p>A clear look at what comparable homes in your area are actually selling for, so your pricing is grounded in real numbers.</p>
+        </div>
+        <div class="step rev">
+          <span class="num">03</span>
+          <h4>Strategy &amp; marketing</h4>
+          <p>Sellers get open houses, feature sheets, and online exposure. Buyers get first look at listings that fit and honest advice on each one.</p>
+        </div>
+        <div class="step rev">
+          <span class="num">04</span>
+          <h4>Negotiation &amp; close</h4>
+          <p>Firm negotiation on your behalf, then guidance through offers, conditions, and paperwork right to closing day.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap grid">
+      <div class="rev">
+        <h2>Real estate, done properly.</h2>
+        <p>Buying or selling a home is one of the biggest financial decisions most families ever make. Shawan works with buyers and sellers across Toronto and the GTA, backed by HomeLife's higher standards — with straight answers, strong negotiation, and marketing that actually reaches buyers.</p>
+        <p>Consultations are always confidential and come with a market evaluation of your home at no cost.</p>
+        <div class="stats">
+          <div class="stat"><b>Toronto &amp; GTA</b><span>Service area</span></div>
+          <div class="stat"><b>Free</b><span>Market evaluation</span></div>
+          <div class="stat"><b>HomeLife</b><span>Higher standards</span></div>
+        </div>
+      </div>
+      <div class="quote rev">
+        “Expert, efficient &amp; experienced — that's not a slogan, it's the standard for every client.”
+        <small>Shawan Sagar · Sales Representative</small>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div>
+        <h3>What is your home worth today?</h3>
+        <p>Get a free, no-obligation market evaluation — usually the first thing worth knowing before you make any move.</p>
+      </div>
+      <a href="tel:+14168760773">Request an evaluation</a>
+    </div>
+  </section>
+
+  <section class="split" id="areas">
+    <div class="wrap">
+      <div class="split-head rev">
+        <h2>Areas served</h2>
+        <p>Working with buyers and sellers across Toronto and the surrounding GTA. Don't see your area? Call and ask — it's likely covered.</p>
+      </div>
+      <div class="chips rev">
+        <span class="chip">Toronto</span>
+        <span class="chip">East York</span>
+        <span class="chip">Scarborough</span>
+        <span class="chip">North York</span>
+        <span class="chip">Etobicoke</span>
+        <span class="chip">Markham</span>
+        <span class="chip">Pickering</span>
+        <span class="chip">Ajax</span>
+        <span class="chip">Mississauga</span>
+        <span class="chip">Brampton</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="split" id="faq">
+    <div class="wrap">
+      <div class="split-head rev">
+        <h2>Common questions</h2>
+      </div>
+      <div class="faq-list rev">
+        <details>
+          <summary>What does it cost to have a market evaluation done?</summary>
+          <p>Nothing. The evaluation and the first consultation are free and carry no obligation to list. You're welcome to take the numbers and think about it.</p>
+        </details>
+        <details>
+          <summary>I'm a first-time buyer. Where do I start?</summary>
+          <p>Start with a conversation before you start looking at homes. Knowing your realistic budget, your mortgage options, and your closing costs up front saves a lot of disappointment later.</p>
+        </details>
+        <details>
+          <summary>How long does it take to sell a home?</summary>
+          <p>It depends on the property, the price, and the market at that moment. That's exactly what the market evaluation is for — an honest estimate for your home rather than a general one.</p>
+        </details>
+        <details>
+          <summary>Is staging available?</summary>
+          <p>Yes, staging is available for sellers. Conditions apply, so ask about it during your consultation.</p>
+        </details>
+        <details>
+          <summary>Do you help with mortgages?</summary>
+          <p>Not directly — mortgages come from lenders. But you'll be connected with trusted lenders and helped through comparing what they offer.</p>
+        </details>
+        <details>
+          <summary>Is my information kept private?</summary>
+          <p>Yes. Consultations are confidential, and your details aren't shared with anyone outside of what's needed for your transaction.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="card rev">
+        <div>
+          <h2>Thinking of a move? <em>Start with a call.</em></h2>
+          <p>Reach Shawan directly for a confidential consultation — no pressure, no obligation.</p>
+        </div>
+        <ul class="details">
+          <li><span class="k">Direct</span><a href="tel:+14168760773">416.876.0773</a></li>
+          <li><span class="k">Email</span><a href="mailto:shawanibs@gmail.com">shawanibs@gmail.com</a></li>
+          <li><span class="k">Office</span><a href="tel:+14162983200">416.298.3200</a></li>
+          <li><span class="k">Fax</span><span>416.298.3440</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap row">
+    <div><b>Shawan Sagar</b>, Sales Representative<br>HomeLife Today Realty Ltd., Brokerage — Independently Owned and Operated</div>
+    <div>© 2026 Shawan Sagar. All rights reserved.</div>
+  </div>
+</footer>
+
+<a class="callbar" href="tel:+14168760773">📞 Call Shawan — 416.876.0773</a>
+
+<script>
+(function () {
+  var els = document.querySelectorAll('.rev');
+  function revealAll() {
+    for (var i = 0; i < els.length; i++) els[i].classList.add('in');
+  }
+  try {
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: .12 });
+      for (var i = 0; i < els.length; i++) io.observe(els[i]);
+      /* Backstop: if anything is still hidden shortly after load, show it. */
+      window.addEventListener('load', function () {
+        setTimeout(revealAll, 1200);
+      });
+    } else {
+      revealAll();
+    }
+  } catch (err) {
+    revealAll();
+  }
+})();
+</script>
+
+</body>
+</html>
